@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-**Última Atualização:** [Data]
+**Última Atualização:** 25/08/2024
 
 ## 1. Introdução
 
